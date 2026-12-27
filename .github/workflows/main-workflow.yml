@@ -2,12 +2,10 @@
 name: Test and Release Main
 
 on:
-  push:
-    branches:
-      - main
+  pull_request:
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "tests would run here"
+      - run: echo "fork branch named main, trigger changed to pull_request"
