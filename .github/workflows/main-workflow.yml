@@ -2,12 +2,10 @@
 name: Test and Release Main
 
 on:
-  push:
-    branches:
-      - main
+  pull_request:
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "tests would run here"
+      - run: echo "the pull request changed this workflow's trigger, its name stays the same"

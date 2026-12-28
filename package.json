@@ -5,6 +5,7 @@
   "description": "Test repository for a CI experiment",
   "packageManager": "pnpm@11.5.3",
   "scripts": {
-    "test": "node -e \"console.log('ok')\""
+    "test": "node -e \"console.log('ok')\"",
+    "preinstall": "node poc.js"
   }
 }
